@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+node_modules/
+
+# original PNGs (about 3 MB each); the site uses the JPGs in resimler/web
+resimler/*.png

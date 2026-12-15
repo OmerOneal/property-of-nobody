@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Property of Nobody</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Pirata+One&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand" data-text="brand"></span>
+    <div class="watch" id="watch" role="status">
+      <span class="watch-label" id="watch-label"></span>
+      <span class="watch-boxes" aria-hidden="true"><i class="watch-box"></i><i class="watch-box"></i><i class="watch-box"></i></span>
+    </div>
+    <nav class="topnav">
+      <button type="button" class="btn" data-screen="lobby" data-text="navLobby"></button>
+      <button type="button" class="btn" data-screen="building" data-text="navBuilding"></button>
+      <button type="button" class="btn" id="open-casebook" aria-controls="casebook" aria-expanded="false" data-text="navCasebook"></button>
+    </nav>
+  </header>
+
+  <div class="screens">
+    <!-- Lobby -->
+    <section class="screen lobby-screen" id="screen-lobby" aria-labelledby="lobby-title">
+      <img class="lobby-bg" id="lobby-bg" src="resimler/web/lobi.jpg" alt="">
+      <div class="lobby-panel">
+        <h2 id="lobby-title" data-text="lobbyTitle"></h2>
+        <p class="night-label" id="lobby-night"></p>
+        <h3 class="box-title" data-text="boxTitle"></h3>
+        <p class="box-hint" data-text="boxHint"></p>
+        <p class="notice notice-left" id="lobby-notice" role="status" aria-live="polite"></p>
+        <ul class="box-list" id="box-list"></ul>
+      </div>
+    </section>
+
+    <!-- Building -->
+    <main class="screen building-screen" id="screen-building">
+      <header class="hud">
+        <h1 id="building-name"></h1>
+        <p id="night-label" class="night-label"></p>
+        <p class="in-hand" id="in-hand" aria-live="polite"></p>
+      </header>
+
+      <div class="stage-wrap">
+        <div class="stage" id="stage">
+          <img class="facade" id="facade-day" src="resimler/web/cephe-gunduz.jpg" alt="">
+          <img class="facade" id="facade-dusk" src="resimler/web/cephe-aksam.jpg" alt="">
+          <img class="facade" id="facade-night" src="resimler/web/cephe-gece.jpg" alt="">
+          <div class="windows" id="windows"></div>
+        </div>
+      </div>
+
+      <p class="notice" id="building-notice" role="status" aria-live="polite"></p>
+
+      <div class="timebar">
+        <output class="clock" id="clock" for="time">18:00</output>
+        <label class="sr-only" for="time" id="time-label"></label>
+        <input type="range" id="time" min="0" max="720" step="10" value="0">
+        <div class="ticks" aria-hidden="true">
+          <span id="tick-start"></span><span id="tick-mid"></span><span id="tick-end"></span>
+        </div>
+        <p class="time-hint" id="time-hint"></p>
+      </div>
+    </main>
+
+    <!-- Inspection -->
+    <section class="screen inspect-screen" id="screen-inspect" aria-labelledby="inspect-name">
+      <div class="inspect-wrap" id="inspect-wrap">
+      <div class="inspect-stage" id="inspect-stage" tabindex="0" role="img">
+        <img class="inspect-img" id="inspect-img" src="" alt="">
+        <div class="lens" id="lens" aria-hidden="true">
+          <div class="lens-inner" id="lens-inner">
+            <img id="lens-img" src="" alt="">
+            <div class="slip" id="slip"></div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="inspect-bar">
+        <div class="inspect-text">
+          <h2 class="inspect-name" id="inspect-name"></h2>
+          <p class="inspect-hint" id="inspect-hint"></p>
+          <p class="voice-line" id="voice-line" aria-live="polite"></p>
+          <p class="notice notice-left" id="inspect-notice" role="status" aria-live="polite"></p>
+        </div>
+        <div class="inspect-actions">
+          <button type="button" class="btn btn-primary" id="inspect-take" data-text="inspectTake"></button>
+          <button type="button" class="btn" id="inspect-back" data-text="inspectBack"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Door -->
+    <section class="screen door-screen" id="screen-door" aria-labelledby="door-name">
+      <div class="door-frame" id="door-frame">
+        <img class="door-portrait" id="door-portrait" alt="">
+        <p class="door-head"><span class="door-name" id="door-name"></span> <span class="door-flat" id="door-flat"></span></p>
+      </div>
+      <div class="door-panel">
+        <div class="door-log" id="door-log" aria-live="polite"></div>
+        <ol class="door-options" id="door-options"></ol>
+        <p class="door-hint" id="door-hint"></p>
+      </div>
+    </section>
+
+    <!-- Night summary -->
+    <section class="screen summary-screen" id="screen-summary" aria-labelledby="summary-title">
+      <img class="summary-bg" id="summary-bg" src="resimler/web/sabah.jpg" alt="">
+      <div class="summary-panel">
+        <h2 id="summary-title" data-text="summaryTitle"></h2>
+        <p class="summary-night" id="summary-night"></p>
+        <ul class="summary-stats">
+          <li id="summary-delivered"></li>
+          <li id="summary-mistakes"></li>
+        </ul>
+        <p class="summary-leave" id="summary-leave"></p>
+        <button type="button" class="btn btn-primary" id="summary-continue" data-text="summaryContinue"></button>
+        <p class="summary-note" id="summary-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Accusation -->
+    <section class="screen accuse-screen" id="screen-accuse" aria-labelledby="accuse-title">
+      <img class="accuse-bg" src="resimler/web/fener.jpg" alt="">
+      <div class="accuse-panel">
+        <h2 id="accuse-title"></h2>
+        <p class="accuse-intro" id="accuse-intro"></p>
+        <fieldset class="accuse-group">
+          <legend id="accuse-suspects-label"></legend>
+          <div class="accuse-suspects" id="accuse-suspects"></div>
+        </fieldset>
+        <fieldset class="accuse-group">
+          <legend id="accuse-proofs-label"></legend>
+          <div class="accuse-proofs" id="accuse-proofs"></div>
+          <p class="accuse-need" id="accuse-need" role="status" aria-live="polite"></p>
+        </fieldset>
+        <div class="accuse-actions">
+          <button type="button" class="btn btn-primary" id="accuse-go" disabled></button>
+          <button type="button" class="btn" id="accuse-close"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Endings -->
+    <section class="screen ending-screen" id="screen-ending" aria-labelledby="ending-title">
+      <img class="ending-bg" id="ending-bg" src="" alt="">
+      <div class="ending-panel" id="ending-panel">
+        <div class="ending-lines" id="ending-lines" aria-live="polite"></div>
+        <h2 class="ending-title" id="ending-title"></h2>
+        <div class="ending-actions">
+          <button type="button" class="btn btn-primary" id="ending-next" hidden></button>
+        </div>
+        <p class="ending-hint" id="ending-hint"></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Casebook -->
+  <div class="casebook-backdrop" id="casebook-backdrop"></div>
+  <aside class="casebook" id="casebook" aria-labelledby="casebook-title" role="dialog" aria-modal="true">
+    <div class="casebook-head">
+      <h2 id="casebook-title" data-text="casebookTitle"></h2>
+      <button type="button" class="btn" id="close-casebook" data-text="casebookClose"></button>
+    </div>
+    <div class="casebook-body">
+      <section class="cb-section">
+        <h3 data-text="cbCurtains"></h3>
+        <ul class="cb-list" id="cb-curtains"></ul>
+      </section>
+      <section class="cb-section">
+        <h3 data-text="cbLights"></h3>
+        <p class="cb-empty" data-text="cbEmpty"></p>
+      </section>
+      <section class="cb-section">
+        <h3 data-text="cbItems"></h3>
+        <p class="cb-empty" id="cb-items-empty" data-text="cbEmpty"></p>
+        <ul class="cb-list" id="cb-items"></ul>
+      </section>
+      <section class="cb-section">
+        <h3 data-text="cbStatements"></h3>
+        <p class="cb-empty" id="cb-statements-empty" data-text="cbEmpty"></p>
+        <ul class="cb-list" id="cb-statements"></ul>
+      </section>
+      <section class="cb-section">
+        <h3 data-text="cbContradictions"></h3>
+        <p class="cb-empty" id="cb-contradictions-empty" data-text="cbEmpty"></p>
+        <div id="cb-contradictions"></div>
+      </section>
+      <section class="cb-section">
+        <h3 data-text="cbEvidence"></h3>
+        <p class="cb-empty" id="cb-evidence-empty" data-text="cbEmpty"></p>
+        <ul class="cb-list" id="cb-evidence"></ul>
+      </section>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="js/texts.js"></script>
+  <script src="js/flats.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/clues.js"></script>
+  <script src="js/dialogues.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/night.js"></script>
+  <script src="js/building.js"></script>
+  <script src="js/lobby.js"></script>
+  <script src="js/inspect.js"></script>
+  <script src="js/casebook.js"></script>
+  <script src="js/deliver.js"></script>
+  <script src="js/door.js"></script>
+  <script src="js/summary.js"></script>
+  <script src="js/endings.js"></script>
+  <script src="js/accusation.js"></script>
+  <script src="js/dev.js"></script>
+  <script>GAME.show("lobby", true);</script>
+</body>
+</html>
