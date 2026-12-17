@@ -84,6 +84,12 @@ window.TEXTS = {
   endingNext: "Continue",
   endingSkip: "Click, or press Space, to read the rest at once.",
 
+  // title screen
+  titleName: "Property of Nobody",
+  titleTagline: "A night caretaker's ledger.",
+  titleBegin: "Begin",
+  titleSkip: "Skip the prologue",
+
   // scenes (their story text is in scene-data.js)
   sceneNext: "Continue",
   sceneSkip: "Click, or press Space, to read the rest at once.",

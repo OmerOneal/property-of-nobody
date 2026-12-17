@@ -1227,6 +1227,85 @@ button {
 body.is-ending .topnav,
 body.is-ending .watch { visibility: hidden; }
 
+/* ---------- title screen ---------- */
+.title-screen { background: #050608; }
+.title-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.title-screen::after {
+  /* a dark pool in the middle holds the name */
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 48% at 50% 50%, rgba(6, 7, 10, 0.72) 0%, rgba(6, 7, 10, 0.35) 65%, transparent 100%),
+    linear-gradient(to top, rgba(6, 7, 10, 0.6) 0%, transparent 40%);
+}
+.title-panel {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+.title-name {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2.8rem, 9vw, 6.5rem);
+  line-height: 1;
+  letter-spacing: 0.03em;
+  color: var(--paper);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.9);
+}
+.title-tagline {
+  margin: 0 0 1.2rem;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  color: var(--amber);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.9);
+}
+.title-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+.title-actions .btn { font-size: 1.1875rem; padding: 0.6rem 2.2rem; }
+.title-skip {
+  background: none;
+  border: 0;
+  padding: 0.25rem 0.4rem;
+  font-size: 0.9375rem;
+  font-style: italic;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-color: rgba(141, 147, 160, 0.5);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+  transition: color 0.3s;
+}
+.title-skip:hover, .title-skip:focus-visible {
+  color: var(--amber);
+  outline: none;
+  text-decoration-color: var(--amber);
+}
+body.is-title .topnav,
+body.is-title .watch { visibility: hidden; }
+
 /* ---------- scenes: prologue and night intro cards ---------- */
 .scene-screen { background: #050608; }
 .scene-bg,

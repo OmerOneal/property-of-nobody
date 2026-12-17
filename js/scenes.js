@@ -56,6 +56,9 @@
     return list;
   }
 
+  // the title screen's "Skip the prologue" (title.js): only the night card stays due
+  G.skipPrologue = function () { prologDue = false; };
+
   // the engine sits in front of GAME.show: the lobby or the facade waits behind a due scene
   var show = G.show;
   G.show = function (name, instant) {

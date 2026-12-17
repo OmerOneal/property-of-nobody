@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Pirata+One&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261217a">
 </head>
 <body>
   <header class="topbar">
@@ -151,6 +151,19 @@
       </div>
     </section>
 
+    <!-- Title screen -->
+    <section class="screen title-screen" id="screen-title" aria-labelledby="title-name">
+      <img class="title-bg" id="title-bg" src="resimler/web/cephe-gece.jpg" alt="">
+      <div class="title-panel" id="title-panel">
+        <h2 class="title-name" id="title-name" data-text="titleName"></h2>
+        <p class="title-tagline" data-text="titleTagline"></p>
+        <div class="title-actions">
+          <button type="button" class="btn btn-primary" id="title-begin" data-text="titleBegin"></button>
+          <button type="button" class="title-skip" id="title-skip" data-text="titleSkip"></button>
+        </div>
+      </div>
+    </section>
+
     <!-- Scenes: prologue and night intro cards -->
     <section class="screen scene-screen" id="screen-scene" aria-labelledby="scene-title">
       <img class="scene-bg" id="scene-bg-a" src="" alt="">
@@ -220,25 +233,26 @@
   </aside>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="js/texts.js"></script>
-  <script src="js/flats.js"></script>
-  <script src="js/items.js"></script>
-  <script src="js/clues.js"></script>
-  <script src="js/dialogues.js"></script>
-  <script src="js/game.js"></script>
-  <script src="js/night.js"></script>
-  <script src="js/building.js"></script>
-  <script src="js/lobby.js"></script>
-  <script src="js/inspect.js"></script>
-  <script src="js/casebook.js"></script>
-  <script src="js/deliver.js"></script>
-  <script src="js/door.js"></script>
-  <script src="js/summary.js"></script>
-  <script src="js/endings.js"></script>
-  <script src="js/accusation.js"></script>
-  <script src="js/scene-data.js"></script>
-  <script src="js/scenes.js"></script>
-  <script src="js/dev.js"></script>
+  <script src="js/texts.js?v=20261217a"></script>
+  <script src="js/flats.js?v=20261217a"></script>
+  <script src="js/items.js?v=20261217a"></script>
+  <script src="js/clues.js?v=20261217a"></script>
+  <script src="js/dialogues.js?v=20261217a"></script>
+  <script src="js/game.js?v=20261217a"></script>
+  <script src="js/night.js?v=20261217a"></script>
+  <script src="js/building.js?v=20261217a"></script>
+  <script src="js/lobby.js?v=20261217a"></script>
+  <script src="js/inspect.js?v=20261217a"></script>
+  <script src="js/casebook.js?v=20261217a"></script>
+  <script src="js/deliver.js?v=20261217a"></script>
+  <script src="js/door.js?v=20261217a"></script>
+  <script src="js/summary.js?v=20261217a"></script>
+  <script src="js/endings.js?v=20261217a"></script>
+  <script src="js/accusation.js?v=20261217a"></script>
+  <script src="js/scene-data.js?v=20261217a"></script>
+  <script src="js/scenes.js?v=20261217a"></script>
+  <script src="js/title.js?v=20261217a"></script>
+  <script src="js/dev.js?v=20261217a"></script>
   <script>GAME.show("lobby", true);</script>
 </body>
 </html>

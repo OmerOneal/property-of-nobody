@@ -166,6 +166,8 @@ Koordinatlar görselin sol üst köşesine göre yüzdedir ve yaklaşıktır. Ko
    - Yapılan (kısmen): js/scenes.js sahne motoru eklendi; scene-data.js'ten görsel, daktilo satırları ve tek düğmeyle prologu (ilk panelin arkasında sessiz prolog.mp4, yüklenmezse ya da hareket azaltılınca durağan görsel) yalnızca sayfa ilk açıldığında, gece giriş kartlarını da her gece başında (Gece 2 ve 3, 3 yanlışla yeniden başlama, Begin again) lobi ya da cepheden önce oynatıyor. ?night= ve ?ending= sahneleri atlıyor; metinler HTML/CSS, geçişler GSAP çapraz solma.
    - Eksik: gece sonu vinyetleri (gece1-sonu, gece2-sonu görselleri üretilmedi), sonların kapanış sahnelerinde final-zil.mp4 ve sabah-kapanis.mp4 videoları ve doğru sondaki tekrar sahnesinin video hali; bunlar istenmediği için yapılmadı.
 8. [ ] Ses, title screen ve cilalama: Howler.js, açılış ekranı, İngilizce metinlerin gözden geçirilmesi, telefon uyumu, hareketi azalt desteği, performans.
+   - Yapılan (1. parça): js/title.js başlık ekranı eklendi; sayfa ilk açıldığında prologdan önce cephe-gece.jpg üstünde "Property of Nobody", alt satır, "Begin" (prolog) ve "Skip the prologue" (doğrudan Gece 1 kartı) çıkıyor, Begin again ve ?night= / ?ending= sonrasında çıkmıyor. index.html'deki bütün yerel CSS ve JS bağlantılarına önbellek sürümü ?v=20261217a eklendi.
+   - Eksik: ses (Howler.js), İngilizce metinlerin gözden geçirilmesi, genel telefon ve performans cilası.
 
 ## Takvim (teslim: 17 Aralık Perşembe 23.59; sunum 18 Aralık)
 - Cumartesi - Pazar (12-13 Aralık): adım 2; hikâye ve diyalog metinleri (sohbette)
