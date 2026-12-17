@@ -224,6 +224,7 @@
   function play(kind, opt) {
     opt = opt || {};
     var e = E[kind], list = scenes(kind, opt), my = ++run;
+    G.emit("ending-start", kind); // for sound.js; changes nothing here
     document.body.classList.add("is-ending");
     titleEl.textContent = "";
     linesEl.innerHTML = "";

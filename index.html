@@ -26,6 +26,7 @@
       <button type="button" class="btn" data-screen="lobby" data-text="navLobby"></button>
       <button type="button" class="btn" data-screen="building" data-text="navBuilding"></button>
       <button type="button" class="btn" id="open-casebook" aria-controls="casebook" aria-expanded="false" data-text="navCasebook"></button>
+      <button type="button" class="btn btn-sound" id="sound-toggle" aria-pressed="false" data-text="soundButton"></button>
     </nav>
   </header>
 
@@ -159,6 +160,7 @@
         <p class="title-tagline" data-text="titleTagline"></p>
         <div class="title-actions">
           <button type="button" class="btn btn-primary" id="title-begin" data-text="titleBegin"></button>
+          <button type="button" class="title-sound" id="title-sound" aria-pressed="false" data-text="soundTitleOff"></button>
           <button type="button" class="title-skip" id="title-skip" data-text="titleSkip"></button>
         </div>
       </div>
@@ -252,6 +254,7 @@
   <script src="js/scene-data.js?v=20261217a"></script>
   <script src="js/scenes.js?v=20261217a"></script>
   <script src="js/title.js?v=20261217a"></script>
+  <script src="js/sound.js?v=20261217a"></script>
   <script src="js/dev.js?v=20261217a"></script>
   <script>GAME.show("lobby", true);</script>
 </body>

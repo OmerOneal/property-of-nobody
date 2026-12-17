@@ -59,7 +59,7 @@
   // Enter or Space anywhere on the title screen begins; a focused button answers by itself
   document.addEventListener("keydown", function (e) {
     if (!open || G.current !== "title" || (e.key !== " " && e.key !== "Enter")) return;
-    if (document.activeElement === beginBtn || document.activeElement === skipBtn) return;
+    if (document.activeElement && document.activeElement.tagName === "BUTTON") return;
     e.preventDefault();
     leave(false);
   });

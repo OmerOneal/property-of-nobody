@@ -1306,6 +1306,29 @@ body.is-ending .watch { visibility: hidden; }
 body.is-title .topnav,
 body.is-title .watch { visibility: hidden; }
 
+/* ---------- sound buttons ---------- */
+.btn-sound[aria-pressed="true"] {
+  border-color: rgba(255, 179, 71, 0.55);
+  color: var(--amber);
+}
+.title-sound {
+  background: rgba(18, 22, 28, 0.6);
+  border: 1px solid rgba(217, 210, 191, 0.25);
+  border-radius: 2px;
+  padding: 0.25rem 0.8rem;
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
+  color: var(--paper);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+  transition: border-color 0.3s, color 0.3s;
+}
+.title-sound[aria-pressed="true"] { color: var(--amber); border-color: rgba(255, 179, 71, 0.55); }
+.title-sound:hover, .title-sound:focus-visible {
+  border-color: var(--amber);
+  color: var(--amber);
+  outline: none;
+}
+
 /* ---------- scenes: prologue and night intro cards ---------- */
 .scene-screen { background: #050608; }
 .scene-bg,

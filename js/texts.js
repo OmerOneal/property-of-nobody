@@ -90,6 +90,11 @@ window.TEXTS = {
   titleBegin: "Begin",
   titleSkip: "Skip the prologue",
 
+  // sound
+  soundButton: "Sound",
+  soundTitleOff: "Sound: off",
+  soundTitleOn: "Sound: on",
+
   // scenes (their story text is in scene-data.js)
   sceneNext: "Continue",
   sceneSkip: "Click, or press Space, to read the rest at once.",
