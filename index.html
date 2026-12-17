@@ -151,6 +151,21 @@
       </div>
     </section>
 
+    <!-- Scenes: prologue and night intro cards -->
+    <section class="screen scene-screen" id="screen-scene" aria-labelledby="scene-title">
+      <img class="scene-bg" id="scene-bg-a" src="" alt="">
+      <img class="scene-bg" id="scene-bg-b" src="" alt="">
+      <video class="scene-video" id="scene-video" muted playsinline preload="none" aria-hidden="true"></video>
+      <div class="scene-panel" id="scene-panel">
+        <h2 class="scene-title" id="scene-title"></h2>
+        <div class="scene-lines" id="scene-lines" aria-live="polite"></div>
+        <div class="scene-actions">
+          <button type="button" class="btn btn-primary" id="scene-next" hidden></button>
+        </div>
+        <p class="scene-hint" id="scene-hint"></p>
+      </div>
+    </section>
+
     <!-- Endings -->
     <section class="screen ending-screen" id="screen-ending" aria-labelledby="ending-title">
       <img class="ending-bg" id="ending-bg" src="" alt="">
@@ -221,6 +236,8 @@
   <script src="js/summary.js"></script>
   <script src="js/endings.js"></script>
   <script src="js/accusation.js"></script>
+  <script src="js/scene-data.js"></script>
+  <script src="js/scenes.js"></script>
   <script src="js/dev.js"></script>
   <script>GAME.show("lobby", true);</script>
 </body>

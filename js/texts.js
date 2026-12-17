@@ -84,6 +84,10 @@ window.TEXTS = {
   endingNext: "Continue",
   endingSkip: "Click, or press Space, to read the rest at once.",
 
+  // scenes (their story text is in scene-data.js)
+  sceneNext: "Continue",
+  sceneSkip: "Click, or press Space, to read the rest at once.",
+
   // casebook
   casebookTitle: "Casebook",
   casebookClose: "Close",
